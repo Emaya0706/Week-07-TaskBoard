@@ -82,7 +82,7 @@ export default function Dashboard() {
             )}
           </p>
         </div>
-        <img className="desk-cat" src="/desk-cat.webp" alt="" width="1200" height="400" />
+        <img className="desk-cat" src={(process.env.NEXT_PUBLIC_BASE_PATH ?? "") + "/desk-cat.webp"} alt="" width="1200" height="400" />
       </section>
       <Overview counts={counts} />
       <div className="desk">
