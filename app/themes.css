@@ -1,0 +1,68 @@
+/* The swatches and the document use the same colour definitions. */
+:root,
+[data-theme='pine'] {
+  --paper: #fbfaf5;
+  --rail: #183d35;
+  --highlight: #ffda76;
+}
+[data-theme='ink'] {
+  --paper: #f6f8fa;
+  --rail: #23344f;
+  --highlight: #b7dafd;
+  --color-primary: #335885;
+  --color-foreground: #202e46;
+  --color-muted-foreground: #59687c;
+  --color-accent: #e0effc;
+  --color-secondary: #eaf0f7;
+  --color-border: #d9e0ea;
+  --color-ring: #739aca;
+}
+[data-theme='clay'] {
+  --paper: #fff8f3;
+  --rail: #542e31;
+  --highlight: #ffbc9b;
+  --color-primary: #924132;
+  --color-foreground: #3b2626;
+  --color-muted-foreground: #735e57;
+  --color-accent: #f7e6da;
+  --color-secondary: #f6eee8;
+  --color-border: #e8dcd5;
+  --color-ring: #c07868;
+}
+:root {
+  --rail-text: color-mix(in srgb, white 86%, var(--rail));
+  --rail-muted: color-mix(in srgb, white 66%, var(--rail));
+}
+.theme-options {
+  display: grid;
+  gap: 0.65rem;
+}
+.theme-options button {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: var(--paper);
+  color: var(--rail);
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+}
+.theme-options button[aria-pressed='true'] {
+  border-color: var(--rail);
+  box-shadow: inset 0 0 0 1px var(--rail);
+}
+.colour-sample {
+  display: flex;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.colour-sample i {
+  width: 24px;
+  height: 32px;
+  background: var(--rail);
+}
+.colour-sample i + i {
+  background: var(--highlight);
+}

@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.sites-runtime/
+coverage/
+.DS_Store
+*.log
+.env*
+.vercel/
